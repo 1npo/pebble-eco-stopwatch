@@ -32,9 +32,14 @@ pebble build
 pebble install --emulator emery
 ```
 
-## Goals and status
+## Purpose
 
-Eco Stopwatch exists to time things while using as little battery as possible, so it trades a live seconds display for fewer redraws. It is a personal project by Nick OMalley.
+I use a stopwatch every time I make coffee or brush my teeth and sometimes forget to stop
+it when I'm done. So the timer keeps running in the background and the seconds keep updating
+on the screen, and my battery is half gone by the time I realize it.
+
+I made this app to solve this problem. It only updates the screen every few seconds, and
+the safeguard prevents it from running indefinitely.
 
 ## Documentation
 
