@@ -5,6 +5,8 @@ A battery-first stopwatch for Pebble. The screen redraws only every N seconds
 optional safeguard halts a forgotten timer at a limit you choose and buzzes
 the watch.
 
+[Get it from the Pebble Appstore](https://apps.repebble.com/eco-stopwatch_35c1226f5e45465ea288d76c).
+
 ## Screenshots
 
 Emery (Pebble Time 2), Color theme, with a 15 minute safeguard set (the
