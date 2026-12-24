@@ -15,11 +15,12 @@ Eco Stopwatch is a stopwatch designed to minimize battery usage. Instead of redr
 
 **Features**
 - Big stacked hours / minutes / seconds display, with up to 99 laps (cumulative time at each press)
-- Scroll through laps while paused; the timer switches to a smaller font past 100 hours (cap 999:59:59)
+- Scroll through laps while paused; times up to 999:59:59
 - Icon bar on the right always shows what the three buttons do
 - State (running, paused, laps) survives exiting the app
 - Safeguard: optionally halt a running timer at a set limit (5 minutes up to 24 hours) so a forgotten timer doesn't run forever. The watch buzzes once and shows HALTED; reset to clear
 - Themes: White on Black, Black on White, and a Color theme with a colored state label (color watches only)
+- Fonts: the bundled Iosevka or one of the watch's system fonts
 - Settings from the Pebble phone app, applied instantly, stored on the watch
 - Works on all Pebble models: Pebble, Pebble Steel, Pebble Time, Time Steel, Time Round, Pebble 2, Pebble Time 2 and the newer Core Devices watches
 
